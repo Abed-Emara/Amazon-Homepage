@@ -1,0 +1,1 @@
+I tried to do my best and learned a lot from this project. First of all, I would like to sincerely thank ITI for this valuable and unique experience. This project represents the frontend of the Amazon.com home page, and it took me very long hours and effort to achieve this result. I hope you enjoy it!
