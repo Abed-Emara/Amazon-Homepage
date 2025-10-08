@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amazon.com. Spend less. Smile more.</title>
+    <link rel="icon" href="./img/favicon.ico">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    
+</head>
+<body>
+    <div id="home"></div>
+
+    <div class="alert">
+        <p><b>Notice!</b></p>
+        <p>My developer would like to inform you that only the homepage has been developed, as creating a website like Amazon requires significant effort. Therefore, external links are currently non-functional and will simply refresh the page. Enjoy your experience! 😊</p>
+        <input onclick="hideAlert()" type="button" value="Ok">
+    </div>
+
+    <section class="top">
+        <header>    
+            <div class="header-left">
+                <img src="./img/logo.png" alt="amazon.com" class="logo hover-border">
+                <span class="location hover-border">
+                    <span>
+                        <b><ion-icon name="location-outline"></ion-icon></b>
+                    </span>
+                    <span>
+                        <p style="font-weight: 400;color: rgb(211, 211, 211);font-size: smaller;justify-content: flex-end;">Deliver to</p>
+                        <p><b>Egypt</b></p>
+                    </span>
+                </span>
+            </div>
+            <div class="header-mid">
+                <span class="search">
+                    <select name="All" id="search-category">
+                        <option selected = "selected">All</option>
+                        <option value = "search-arts-&-crafts">Arts & Crafts</option>
+                        <option value = "search-arts-&-crafts">Automative</option>
+                        <option value = "search-arts-&-crafts">book</option>
+                        <option value = "search-arts-&-crafts">Electronics</option>
+                    </select>
+                    <input id="search_bar" onfocus="search_focus()" onblur="search_blur()" type="text" placeholder="Search Amazon">
+                    <ion-icon name="search"></ion-icon>
+                </span>
+            </div>                  
+            <div class="header-right">
+                <span class="lang show-cond-lang hover-border">
+                    <div class="lang-btn">
+                        <img src="./img/en.png" alt="English">
+                        <b>EN</b><ion-icon name="caret-down-outline"></ion-icon>
+                    </div>
+                    <div class="lang-nav show-lang">
+                        <div class="arrow"></div>
+                        <p>Choose a language</p>                                   
+                            <label for="en"><input id="en" checked type="radio" name="lang" value="en">English - EN</label>                
+                        <hr>
+                            <label for="es"><input type="radio" name="lang" value="es" id="es">espanol - ES</label>                  
+                            <label for="ar"><input type="radio" name="lang" value="ar" id="ar">العربية - AR</label>                       
+                            <label for="de"><input type="radio" name="lang" value="de" id="de">Deutsch - DE</label>    
+                            <label for="ko"><input type="radio" name="lang" value="ko" id="ko">한국어 - KO</label>                        
+                            <label for="zh"><input type="radio" name="lang" value="zh" id="zh">中文 (简体) - ZH</label>                        
+                        <hr>
+                        <p style="margin: 10px 0 0;">Change currency</p>
+                        <p style="margin: 10px 0;"><span>EGP - Egyptian Pound</span><span><a href="">Change</a></span></p>
+                        <hr>
+                        <p><img src="./img/en.png" alt="English">You are shopping on</p>
+                        <p>Amazon.com</p>
+                        <p style="justify-content: center;"><a href="">Change country/region.</a></p>
+                    </div>
+                </span>
+                <span class="user show-cond-user hover-border">
+                    <div class="user-btn">
+                        <p>Hello, sign in</p>
+                        <p><b>Account & Lists</b><ion-icon name="caret-down-outline"></ion-icon></p>
+                    </div>
+                    <div class="user-nav show-user">
+                        <div class="arrow"></div>
+                        <div class="sign">
+                            <input type="button" value="Sign in">
+                            <p>New customer? <a href="">Start here</a></p>
+                        </div>
+                        <div class="lower-user-nav">
+                            <span class="l-user-nav">
+                                <b>Your Lists</b>
+                                <p><a href="">Create a list</a></p>
+                                <p><a href="">Find a List or Registry</a></p>
+                            </span>
+                            <span>
+                                <b>Your Account</b>
+                                <p><a href="">Account</a></p>
+                                <p><a href="">Orders</a></p>
+                                <p><a href="">Recommendations</a></p>
+                                <p><a href="">Browsing History</a></p>
+                                <p><a href="">Watchlist</a></p>
+                                <p><a href="">Video Purchases & Rentals</a></p>
+                                <p><a href="">Kindle Unlimited</a></p>
+                                <p><a href="">Content & Devices</a></p>
+                                <p><a href="">Subscribe & Save Items</a></p>
+                                <p><a href="">Membership & Subscriptions</a></p>
+                                <p><a href="">Music Library</a></p>
+                            </span>
+                        </div>
+                    </div>
+                    
+                </span>
+                <span class="returns hover-border"><p style="font-size: small;font-weight: 400;">Returns</p><p><b>& Orders</b></p></span>
+                <span style="font-size: 35px;" class=" hover-border material-symbols-outlined">shopping_cart</span>
+            </div>
+            
+        </header>
+        <nav>
+            <span><b>
+                <span class="material-symbols-outlined">menu</span>
+                <span>All</span>
+            </b></span>
+            <span>Today's Deals</span>
+            <span>Prime Video</span>
+            <span>Registry</span>
+            <span>Gift Cards</span>
+            <span>Customer Service</span>
+            <span>Sell</span>
+        </nav>
+    </section>
+
+    <section class="content">
+        <div class="main-slider">
+            <div class="slider">
+                <div class="slide move">
+                    <img src="./img/slide2.jpg" alt="">
+                </div>
+                <div class="slide move">
+                    <img src="./img/slide1.jpg" alt="">
+                </div>
+                <div class="slide move">
+                    <img src="./img/slide3.jpg" alt="">
+                </div>
+                <div class="slide move">
+                    <img src="./img/slide4.jpg" alt="">
+                </div>
+            </div>
+
+            <ion-icon class="right" onclick="nextSlide()" name="chevron-forward-sharp"></ion-icon>
+            <ion-icon class="left" onclick="prevSlide()" name="chevron-back-sharp"></ion-icon>
+            <ion-icon class="right" onclick="nextSlide()" name="chevron-forward-sharp"></ion-icon>
+            <ion-icon class="left" onclick="prevSlide()" name="chevron-back-sharp"></ion-icon>
+            <div class="shadow"></div>
+        </div>
+        <div class="cards">
+            <div class="card">
+                <p><b>Get your game on</b></p>
+                <span class="full-a" ><a href=""><img class="full-img" src="./img/gaming.jpg"><p>Shop gaming</p></a></span>
+            </div>
+            <div class="card">
+                <p><b>Shop Fashion for less</b></p>
+                <span>
+                    <a class="half-a" href=""><img src="./img/cloth1.jpg"><p>Jeans under $50</p></a>
+                    <a class="half-a" href=""><img src="./img/cloth2.jpg"><p>Tops under $25</p></a>
+                    <a class="half-a" href=""><img src="./img/cloth3.jpg"><p>Dresses under $30</p></a>
+                    <a class="half-a" href=""><img src="./img/cloth4.jpg"><p>Shoes under $50</p></a>
+                </span>
+                <a href="">See all deals</a>
+            </div>
+            <div class="card">
+                <p><b>Shop Fashion for less</b></p>
+                <span>
+                    <a class="half-a" href=""><img src="./img/home1.jpg"><p>Jeans under $50</p></a>
+                    <a class="half-a" href=""><img src="./img/home2.jpg"><p>Tops under $25</p></a>
+                    <a class="half-a" href=""><img src="./img/home3.jpg"><p>Dresses under $30</p></a>
+                    <a class="half-a" href=""><img src="./img/home4.jpg"><p>Shoes under $50</p></a>
+                </span>
+                <a href="">See all deals</a>
+            </div>
+            <div class="card">
+                <p><b>Shop Fashion for less</b></p>
+                <span>
+                    <a class="half-a" href=""><img src="./img/kitch1.jpg"><p>Jeans under $50</p></a>
+                    <a class="half-a" href=""><img src="./img/kitch2.jpg"><p>Tops under $25</p></a>
+                    <a class="half-a" href=""><img src="./img/kitch3.jpg"><p>Dresses under $30</p></a>
+                    <a class="half-a" href=""><img src="./img/kitch4.jpg"><p>Shoes under $50</p></a>
+                </span>
+                <a href="">See all deals</a>
+            </div>
+            <div class="card">
+                <p><b>Refresh your space</b></p>
+                <span>
+                    <a class="half-a" href=""><img src="./img/refresh1.jpg"><p>Jeans under $50</p></a>
+                    <a class="half-a" href=""><img src="./img/refresh2.jpg"><p>Tops under $25</p></a>
+                    <a class="half-a" href=""><img src="./img/refresh3.jpg"><p>Dresses under $30</p></a>
+                    <a class="half-a" href=""><img src="./img/refresh4.jpg"><p>Shoes under $50</p></a>
+                </span>
+                <a href="">See all deals</a>
+            </div>
+            <div class="card">
+                <p><b>Level up your PC here</b></p>
+                <span>
+                    <a class="half-a" href=""><img src="./img/pc1.jpg"><p>Jeans under $50</p></a>
+                    <a class="half-a" href=""><img src="./img/pc2.jpg"><p>Tops under $25</p></a>
+                    <a class="half-a" href=""><img src="./img/pc3.jpg"><p>Dresses under $30</p></a>
+                    <a class="half-a" href=""><img src="./img/pc4.jpg"><p>Shoes under $50</p></a>
+                </span>
+                <a href="">See all deals</a>
+            </div>
+            <div class="card">
+                <p><b>Level up your beauty routine</b></p>
+                <span>
+                    <a class="half-a" href=""><img src="./img/beauty1.jpg"><p>Jeans under $50</p></a>
+                    <a class="half-a" href=""><img src="./img/beauty2.jpg"><p>Tops under $25</p></a>
+                    <a class="half-a" href=""><img src="./img/beauty3.jpg"><p>Dresses under $30</p></a>
+                    <a class="half-a" href=""><img src="./img/beauty4.jpg"><p>Shoes under $50</p></a>
+                </span>
+                <a href="">See all deals</a>
+            </div>
+            <div class="card">
+                <p><b>Have more fun with family</b></p>
+                <span>
+                    <a class="half-a" href=""><img src="./img/toy1.jpg"><p>Jeans under $50</p></a>
+                    <a class="half-a" href=""><img src="./img/toy2.jpg"><p>Tops under $25</p></a>
+                    <a class="half-a" href=""><img src="./img/toy3.jpg"><p>Dresses under $30</p></a>
+                    <a class="half-a" href=""><img src="./img/toy4.jpg"><p>Shoes under $50</p></a>
+                </span>
+                <a href="">See all deals</a>
+            </div>
+        </div>
+        <div class="hori_slider">
+            <p><b>Best Sellers in Computers & Accesories</b></p>
+            <ion-icon class="right" onclick="nextSlide()" name="chevron-forward-outline"></ion-icon>
+            <ion-icon class="left" onclick="prevSlide()" name="chevron-back-outline"></ion-icon>
+            <ul class="h-slider">
+                <li><a href=""><img src="./img/h1.jpg" alt=""></a></li>
+                <li><a href=""><img src="./img/h2.jpg" alt=""></a></li>
+                <li><a href=""><img src="./img/h3.jpg" alt=""></a></li>
+                <li><a href=""><img src="./img/h4.jpg" alt=""></a></li>
+                <li><a href=""><img src="./img/h5.jpg" alt=""></a></li>
+                <li><a href=""><img src="./img/h6.jpg" alt=""></a></li>
+                <li><a href=""><img src="./img/h7.jpg" alt=""></a></li>
+                <li><a href=""><img src="./img/h8.jpg" alt=""></a></li>
+                <li><a href=""><img src="./img/h9.jpg" alt=""></a></li>
+                <li><a href=""><img src="./img/h10.jpg" alt=""></a></li>
+                <li><a href=""><img src="./img/h11.jpg" alt=""></a></li>
+                <li><a href=""><img src="./img/h12.jpg" alt=""></a></li>
+                <li><a href=""><img src="./img/h13.jpg" alt=""></a></li>
+                <li><a href=""><img src="./img/h14.jpg" alt=""></a></li>
+                <li><a href=""><img src="./img/h15.jpg" alt=""></a></li>
+                <li><a href=""><img src="./img/h16.jpg" alt=""></a></li>
+                <li><a href=""><img src="./img/h17.jpg" alt=""></a></li>
+            </ul>
+        </div>
+    </section>
+    <section class="sign-section">
+        <hr>
+        <p><b>See Personalized recommendations</b></p>
+        <input type="button" value="Sign in">
+        <p><span>New customer?</span><span><a href="">Start here.</a></span></p>
+        <hr>
+    </section>
+    
+    <footer>
+        <a href="#home"><div class="back-btn">Back to top</div></a>
+        <div class="links">
+            <span>
+                <p><b>Get to Know Us</b></p>
+                <p><a href="">Careers</a></p>
+                <p><a href="">Blog</a></p>
+                <p><a href="">About Amazon</a></p>
+                <p><a href="">Invertor Relations</a></p>
+                <p><a href="">Amazon Devices</a></p>
+                <p><a href="">Amazon Science</a></p>
+            </span>
+            <span>
+                <p><b>Make Money with Us</b></p>
+                <p><a href="">Sell products on Amazon</a></p>
+                <p><a href="">Sell on Amazon Business</a></p>
+                <p><a href="">Sell apps on Amazon</a></p>
+                <p><a href="">Become an Affiliate</a></p>
+                <p><a href="">Advertise your products</a></p>
+                <p><a href="">Self-Publish with Us</a></p>
+                <p><a href="">Host an Amazon Hub</a></p>
+                <p><a href="">See More Make Money with Us</a></p>
+            </span>
+            <span class="mid">
+                <p><b>Amazon Payment Products</b></p>
+                <p><a href="">Amazon Business</a></p>
+                <p><a href="">Shop with Points</a></p>
+                <p><a href="">Reload Your Balance</a></p>
+                <p><a href="">Amazon Currency Converter</a></p>
+            </span>
+            <span class="last">
+                <p><b>Let Us Help You</b></p>
+                <p><a href="">Amazon and COVID-19</a></p>
+                <p><a href="">Your Account</a></p>
+                <p><a href="">Your Orders</a></p>
+                <p><a href="">Shipping Rates & Policies</a></p>
+                <p><a href="">Returns & Replacements</a></p>
+                <p><a href="">Manage Your Content and Devices<a></p>
+                <p><a href="">Help<a></p>
+            </span>
+        </div>
+        <hr style="border: 0.5px solid #9f9f9f33;">
+        <div class="currency">
+            <a href="index.html"><img style="max-width: 100px;" src="./img/logo.png" alt=""></a>
+            <div class="btns">
+                <span class="btn show-cond-lang2">
+                    <div class="lang-btn show-cond-lang2">
+                        <span class="material-symbols-outlined">language</span>
+                        <span>English</span>
+                        <span class="material-symbols-outlined">unfold_more</span>
+                    </div>
+                    <div class="lang-nav show-lang2">
+                        <div class="arrow"></div>
+                        <p>Choose a language</p>                                   
+                        <label for="en2"><input id="en2" checked type="radio" name="lang" value="en">English - EN</label>                
+                        <hr>
+                        <label for="es2"><input type="radio" name="lang" value="es" id="es2">espanol - ES</label>                  
+                        <label for="ar2"><input type="radio" name="lang" value="ar" id="ar2">العربية - AR</label>                       
+                        <label for="de2"><input type="radio" name="lang" value="de" id="de2">Deutsch - DE</label>    
+                        <label for="ko2"><input type="radio" name="lang" value="ko" id="ko2">한국어 - KO</label>                        
+                        <label for="zh2"><input type="radio" name="lang" value="zh" id="zh2">中文 (简体) - ZH</label>  
+                    </div>
+                </span>
+                <span class="btn">
+                    <span><b>$</b></span>
+                    <span>USD - U.S. Dollar</span>
+                </span>
+                <span class="btn">
+                    <img src="./img/en.png" alt="English">
+                    <span>United States</span>
+                </span>
+            </div>
+        </div>
+        <div class="amazon-services-links">
+            <div class="navFooterMoreOnAmazon navFooterMoreOnAmazonWrapper" aria-label="More on Amazon">
+        <ul>
+            <li><a href="">
+                <h5 class="ser-heading">Amazon Music</h5>
+                <span class=" footer-txt">Stream millions<br>of songs</span>
+            </a></li>
+            <li class="aria-hidden" aria-hidden="true" ></li>
+            <li><a href="">
+                <h5 class="ser-heading">Amazon Ads</h5>
+                <span class=" footer-txt">Reach customers<br>wherever they<br>spend their time</span>
+            </a></li>
+                <li class="aria-hidden" aria-hidden="true" ></li>
+            <li><a href="">
+                <h5 class="ser-heading">6pm</h5>
+                <span class=" footer-txt">Score deals<br>on fashion brands</span>
+            </a></li>
+                <li class="aria-hidden" aria-hidden="true" ></li>
+            <li><a href="">
+                <h5 class="ser-heading">AbeBooks</h5>
+                <span class=" footer-txt">Books, art<br>&amp; collectibles</span>
+            </a></li>
+                <li class="aria-hidden" aria-hidden="true" ></li>
+            <li><a href="">
+                <h5 class="ser-heading">ACX </h5>
+                <span class=" footer-txt">Audiobook Publishing<br>Made Easy</span>
+            </a></li>
+                <li class="aria-hidden" aria-hidden="true" ></li>
+            <li><a href="">
+                <h5 class="ser-heading">Sell on Amazon</h5>
+                <span class=" footer-txt">Start a Selling Account</span>
+            </a></li>
+                <li class="aria-hidden" aria-hidden="true" ></li>
+            <li><a href="">
+                <h5 class="ser-heading">Veeqo</h5>
+                <span class=" footer-txt">Shipping Software<br>Inventory Management</span></a></li>
+        </ul>
+
+        <ul>
+            <li><a href="">
+                <h5 class="ser-heading">Amazon Business</h5>
+                <span class=" footer-txt">Everything For<br>Your Business</span>
+            </a></li>
+                <li class="aria-hidden" aria-hidden="true" ></li>
+            <li><a href="">
+                <h5 class="ser-heading">AmazonGlobal</h5>
+                <span class=" footer-txt">Ship Orders<br>Internationally</span>
+            </a></li>
+                <li class="aria-hidden" aria-hidden="true" ></li>
+            <li><a href="">
+                <h5 class="ser-heading">Amazon Web Services</h5>
+                <span class=" footer-txt">Scalable Cloud<br>Computing Services</span>
+            </a></li>
+                <li class="aria-hidden" aria-hidden="true" ></li>
+            <li><a href="">
+                <h5 class="ser-heading">Audible</h5>
+                <span class=" footer-txt">Listen to Books &amp; Original<br>Audio Performances</span>
+            </a></li>
+                <li class="aria-hidden" aria-hidden="true"></li>
+            <li><a href="">
+                <h5 class="ser-heading">Box Office Mojo</h5>
+                <span class=" footer-txt">Find Movie<br>Box Office Data</span>
+            </a></li>
+                <li class="aria-hidden" aria-hidden="true"></li>
+            <li><a href="">
+                <h5 class="ser-heading">Goodreads</h5>
+                <span class=" footer-txt">Book reviews<br>&amp; recommendations</span>
+            </a></li>
+                <li class="aria-hidden" aria-hidden="true"></li>
+            <li><a href="">
+                <h5 class="ser-heading">IMDb</h5>
+                <span class=" footer-txt">Movies, TV<br>& Celebrities</span>
+            </a></li>
+        </ul>
+
+    </div>
+        </div>
+    </footer>
+    
+    <div class="black"></div>
+    <script src="main.js"></script>
+
+</body>
+</html>
